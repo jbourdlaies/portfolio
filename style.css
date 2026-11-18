@@ -482,7 +482,11 @@ circle.selected {
 }
 
 #file-visualization {
-  margin-block: 4em;
+    position: sticky;
+    top: 1em;
+    height: 50vh;
+    overflow-y: auto;
+    margin-block: 0;
 }
 
 #files {
@@ -596,6 +600,14 @@ circle.selected {
 
   #commit-time {
     margin-left: 0;
+  }
+
+  #file-visualization {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    margin-block: 2em;
   }
 
 }
