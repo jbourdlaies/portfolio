@@ -500,8 +500,8 @@ function renderCommitStory() {
              rel="noopener noreferrer">
             ${
               i > 0
-                ? 'another glorious commit'
-                : 'my first commit, and it was glorious'
+                ? 'another commit'
+                : 'my first commit'
             }
           </a>.
         </p>
@@ -522,8 +522,7 @@ function renderCommitStory() {
         </p>
 
         <p>
-          Then I looked over all I had made,
-          and I saw that it was very good.
+          All changes were successful!
         </p>
       `
     );
