@@ -613,22 +613,25 @@ circle.selected {
 }
 
 html {
+  color-scheme: light;
+
+  --color-accent: #7c3aed;
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-color: #e2e8f0;
+
+  accent-color: var(--color-accent);
+}
+
+html[data-theme="dark"] {
   color-scheme: dark;
+
   --color-accent: #a78bfa;
   --bg-main: #111827;
   --bg-card: #1f2937;
   --text-main: #f3f4f6;
   --text-muted: #9ca3af;
   --border-color: #374151;
-
-  background: var(--bg-main);
-  color: var(--text-main);
-  accent-color: var(--color-accent);
-}
-
-body {
-  background: var(--bg-main);
-  color: var(--text-main);
-  font-family: Inter, system-ui, sans-serif;
-  line-height: 1.7;
 }

@@ -3,7 +3,7 @@
   "title": "Care Parrots: Exploring Parrot Conservation",
   "year": "2026",
   "image": "../images/careparrots.png",
-  "description": "A website I created that employs HTML, CSS, JavaScript, D3.js, and geospatial data. Using a dataset provided by BIRDBASE containing avian biogeography, four interactive visualizations were made (heatmap, horizontal bar chart, bubble chart, and choropleth) to explore traits associated with parrot extinction risk. URL: https://jbourdlaies.github.io/dsc-106-final-project/#home"
+  "description": "A website I created that employs HTML, CSS, JavaScript, D3.js, and geospatial data. Using a dataset provided by BIRDBASE containing extensive data on avian traits, four interactive visualizations were made (heatmap, horizontal bar chart, bubble chart, and choropleth) to explore traits associated with parrot extinction risk. URL: https://jbourdlaies.github.io/dsc-106-final-project/#home"
   },
   {
   "title": "Bikewatchers: Boston Bike Traffic Visualization",
