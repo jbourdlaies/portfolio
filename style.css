@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 html {
   color-scheme: light dark;
@@ -22,7 +22,7 @@ html {
 }
 
 body {
-  font: 100%/1.5 'DM Sans', sans-serif;
+  font: 100%/1.6 'Space Grotesk', sans-serif;
 
   max-width: 100ch;
   margin-inline: max(1em, (100% - 100ch) / 2);
