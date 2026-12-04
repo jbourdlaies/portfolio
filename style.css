@@ -611,3 +611,24 @@ circle.selected {
   }
 
 }
+
+html {
+  color-scheme: dark;
+  --color-accent: #a78bfa;
+  --bg-main: #111827;
+  --bg-card: #1f2937;
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --border-color: #374151;
+
+  background: var(--bg-main);
+  color: var(--text-main);
+  accent-color: var(--color-accent);
+}
+
+body {
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-family: Inter, system-ui, sans-serif;
+  line-height: 1.7;
+}
