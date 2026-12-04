@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100;200;300;400;500;600;700;800;900&display=swap');
 
 html {
   color-scheme: light dark;
@@ -22,7 +22,10 @@ html {
 }
 
 body {
-  font: 400 100%/1.6 'Inter Tight', sans-serif;
+  font-family: 'Datatype', monospace;
+  font-weight: 300;
+  font-size: 100%;
+  line-height: 1.6;
 
   max-width: 100ch;
   margin-inline: max(1em, (100% - 100ch) / 2);
