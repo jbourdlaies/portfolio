@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&display=swap');
 
 html {
   color-scheme: light dark;
@@ -22,8 +22,8 @@ html {
 }
 
 body {
-  font-family: 'Datatype', monospace;
-  font-weight: 300;
+  font-family: 'Lekton', monospace;
+  font-weight: 400;
   font-size: 100%;
   line-height: 1.6;
 

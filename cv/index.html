@@ -3,49 +3,308 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV of Justin Bourdlaies, UC San Diego Data Science student.">
     <title>Justin Bourdlaies: CV</title>
     <link rel="stylesheet" href="../style.css">
     <script type="module" src="../global.js"></script>
 </head>
+
 <body>
+    <header class="cv-header">
+        <h1>Justin Bourdlaies</h1>
+    </header>
 
-    <h1>Justin Bourdlaies</h1>
+    <main class="cv">
 
-    <section>
-        <h2>Education</h2>
+        <section>
+            <h2>Education</h2>
 
-        <p>UC San Diego</p>
-        <p>Data Science</p>
-        <time>2024–2028</time>
-    </section>
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>University of California, San Diego</h3>
+                    <p class="cv-location">La Jolla, CA</p>
+                </div>
 
-    <section>
-        <h2>Experience</h2>
+                <p>
+                    Bachelor of Science in Data Science
+                    <span class="cv-detail">· 3.6/4.0 GPA</span>
+                </p>
 
-        <article>
-            <h3>Shift Lead</h3>
-            <p>Pressed Juicery</p>
-            <time>2025-2026</time>
+                <p class="cv-date">
+                    Expected Graduation: <time datetime="2028-06">June 2028</time>
+                </p>
+            </article>
+        </section>
 
-            <ul>
-                <li>Managed inventory.</li>
-                <li>Conducted customer surveys.</li>
-            </ul>
-        </article>
-    </section>
+        <section>
+            <h2>Technical Skills</h2>
 
-    <section>
-        <h2>Skills</h2>
+            <dl class="cv-skills">
+                <div>
+                    <dt>Programming Languages</dt>
+                    <dd>Python, Java, SQL, R, JavaScript, HTML, CSS</dd>
+                </div>
 
-        <ul>
-            <li>Python</li>
-            <li>Pandas</li>
-            <li>Java</li>
-            <li>HTML</li>
-            <li>Matplotlib</li>
-            <li>Seaborn</li>
-        </ul>
-    </section>
+                <div>
+                    <dt>Data Science &amp; Machine Learning</dt>
+                    <dd>
+                        Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn,
+                        Plotly, D3; Linear Regression, Random Forest Regression,
+                        K-Nearest Neighbors (KNN), Clustering, Machine Learning Pipelines
+                    </dd>
+                </div>
 
+                <div>
+                    <dt>Tools</dt>
+                    <dd>
+                        Git, GitHub, Jupyter Notebook, VS Code, Tableau,
+                        Godot, Microsoft Excel, Google Sheets
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Mathematics &amp; Statistics</dt>
+                    <dd>
+                        Linear Algebra, Multivariable Calculus, Vector Calculus,
+                        Econometrics, Statistics
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Spoken Languages</dt>
+                    <dd>
+                        Spanish (Intermediate, Seal of Biliteracy),
+                        Mandarin (Intermediate)
+                    </dd>
+                </div>
+            </dl>
+        </section>
+
+        <section>
+            <h2>Research Experience</h2>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>GCSC Project — Halıcıoğlu Data Science Institute, UC San Diego</h3>
+                    <p class="cv-location">La Jolla, CA</p>
+                </div>
+
+                <p class="cv-link">
+                    <a href="https://github.com/jbourdlaies/GCSC_PROJECT"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Repository
+                    </a>
+                </p>
+
+                <div class="cv-role-date">
+                    <p><em>Research Assistant &amp; Programmer</em></p>
+                    <p class="cv-date">
+                        <time datetime="2026-09">Sep 2026</time> – Present
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Applying the Gene Co-Regulation Score (GCSC) model to
+                        analyze SNP-target gene associations using eQTL-related datasets.
+                    </li>
+                    <li>
+                        Modifying and expanding the model's code and algorithm
+                        to move beyond pairwise analysis and evaluate associations
+                        among three or more genes.
+                    </li>
+                    <li>
+                        Developing Python workflows for data preprocessing,
+                        model implementation, evaluation, and statistical analysis.
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>Care Parrots — DSC 106: Introduction to Data Visualization, UC San Diego</h3>
+                    <p class="cv-location">La Jolla, CA</p>
+                </div>
+
+                <p class="cv-link">
+                    <a href="https://jbourdlaies.github.io/dsc-106-final-project/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Project
+                    </a>
+                </p>
+
+                <div class="cv-role-date">
+                    <p><em>Lead Researcher &amp; Developer</em></p>
+                    <p class="cv-date">
+                        <time datetime="2026-09">Sep 2026</time> – Present
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Analyzing parrot biodiversity and biological traits to
+                        investigate potential relationships with species extinction vulnerability.
+                    </li>
+                    <li>
+                        Building interactive D3 visualizations featuring dynamic
+                        filtering, hover interactions, and linked views to explore
+                        conservation data and communicate research findings.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>Predicting Hawaiian Business Ratings — DSC 80: Practice/Application of Data Science, UC San Diego</h3>
+                    <p class="cv-location">La Jolla, CA</p>
+                </div>
+
+                <p class="cv-link">
+                    <a href="https://jbourdlaies.github.io/Predicting-Hawaiian-Business-Ratings-from-Google-Review-Data/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View Project
+                    </a>
+                </p>
+
+                <div class="cv-role-date">
+                    <p><em>Lead Researcher &amp; Developer</em></p>
+                    <p class="cv-date">
+                        <time datetime="2026-03">Mar 2026</time> –
+                        <time datetime="2026-06">Jun 2026</time>
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Processed and analyzed 1.5M+ Google Maps reviews and
+                        21K+ business records to explore factors related to ratings,
+                        conduct permutation-based hypothesis testing, assess the
+                        impact of missing data, and evaluate model fairness and performance.
+                    </li>
+                    <li>
+                        Built a machine learning pipeline using feature engineering,
+                        linear regression, and random forest regression to predict
+                        review ratings, optimizing model hyperparameters using
+                        GridSearchCV and 3-fold cross-validation to achieve a test RMSE of 0.881.
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Work Experience</h2>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>Ocean Eyes Optometry</h3>
+                    <p class="cv-location">Carlsbad, CA</p>
+                </div>
+
+                <div class="cv-role-date">
+                    <p><em>Optometric Analytics Intern</em></p>
+                    <p class="cv-date">
+                        <time datetime="2026-02">Feb 2026</time> –
+                        <time datetime="2026-07">Jul 2026</time>
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Assisted with clinical diagnostic procedures and collected
+                        visual-system measurements using specialized ophthalmic
+                        equipment such as the keratometer, lensometer, and visual field analyzers.
+                    </li>
+                    <li>
+                        Forecasted medical supply demand and tracked expiration
+                        dates using Excel to support inventory management.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>Pressed Juicery</h3>
+                    <p class="cv-location">Carlsbad, CA</p>
+                </div>
+
+                <div class="cv-role-date">
+                    <p><em>Shift Lead</em></p>
+                    <p class="cv-date">
+                        <time datetime="2025-08">Aug 2025</time> –
+                        <time datetime="2026-07">Jul 2026</time>
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Analyzed customer retention and product preferences across
+                        100+ survey responses to identify purchasing trends and
+                        recommend menu/store optimizations.
+                    </li>
+                    <li>
+                        Managed sales and inventory using POS/OLO systems while
+                        coordinating team workflows and daily operations.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>CollegeBoard</h3>
+                    <p class="cv-location">Online, Global</p>
+                </div>
+
+                <div class="cv-role-date">
+                    <p><em>SAT Tutor</em></p>
+                    <p class="cv-date">
+                        <time datetime="2024-04">Apr 2024</time> –
+                        <time datetime="2024-06">Jun 2024</time>
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Tutored 31 students across 5 U.S. states, China, Taiwan,
+                        and India through an online SAT preparation program.
+                    </li>
+                    <li>
+                        Developed instructional materials, delivered 8+ sessions
+                        (75+ minutes each), and monitored student progress to adapt
+                        teaching strategies, receiving positive reviews from all 31 students.
+                    </li>
+                </ul>
+            </article>
+
+            <article class="cv-entry">
+                <div class="cv-entry-heading">
+                    <h3>Agua Hedionda Lagoon Foundation</h3>
+                    <p class="cv-location">Carlsbad, CA</p>
+                </div>
+
+                <div class="cv-role-date">
+                    <p><em>Wildlife Docent</em></p>
+                    <p class="cv-date">
+                        <time datetime="2022-05">May 2022</time> –
+                        <time datetime="2024-06">Jun 2024</time>
+                    </p>
+                </div>
+
+                <ul>
+                    <li>
+                        Educated 200+ visitors about local ecosystems and wildlife
+                        while assisting with animal care and exhibit activities.
+                    </li>
+                </ul>
+            </article>
+        </section>
+
+    </main>
 </body>
 </html>

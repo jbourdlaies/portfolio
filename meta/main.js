@@ -520,10 +520,6 @@ function renderCommitStory() {
           </strong>
           files.
         </p>
-
-        <p>
-          All changes were successful!
-        </p>
       `
     );
 }
