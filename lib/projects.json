@@ -3,13 +3,13 @@
   "title": "Care Parrots: Exploring Parrot Conservation",
   "year": "2026",
   "image": "/portfolio/images/careparrots.png",
-  "description": "A website I created that employs HTML, CSS, JavaScript, D3.js, and geospatial data. Using a dataset provided by BIRDBASE containing extensive data on avian traits, four interactive visualizations were made (heatmap, horizontal bar chart, bubble chart, and choropleth) to explore traits associated with parrot extinction risk. URL: https://jbourdlaies.github.io/dsc-106-final-project/#home"
+  "description": "A website I created that employs HTML, CSS, JavaScript, D3.js, and geospatial data. Using a dataset provided by BIRDBASE containing extensive data on avian traits, four interactive visualizations were made (heatmap, horizontal bar chart, bubble chart, and choropleth) to explore traits associated with parrot extinction risk."
   },
   {
   "title": "Bikewatchers: Boston Bike Traffic Visualization",
   "year": "2026",
   "image": "/portfolio/images/bikewatchers.png",
-  "description": "An interactive data visualization I built using JavaScript, D3.js, and Mapbox GL JS. It visualizes existing bike lanes across Boston and Cambridge alongside Bluebikes station locations and traffic patterns. Users can explore bike traffic volume, distinguish between arrivals and departures, and filter traffic by time of day. URL: https://jbourdlaies.github.io/bikewatchers/"
+  "description": "An interactive data visualization I built using JavaScript, D3.js, and Mapbox GL JS. It visualizes existing bike lanes across Boston and Cambridge alongside Bluebikes station locations and traffic patterns. Users can explore bike traffic volume, distinguish between arrivals and departures, and filter traffic by time of day."
   }, 
   {
     "title": "Annual Global Temperature Anomalies from 1960-2025 Relative to 1950-1980",
